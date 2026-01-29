@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  font-family: Poppins, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f7fbfb;
+}
+
+.screen {
+  display: none;
+  padding: 20px;
+}
+.active {
+  display: block;
+}
+
+/* Splash */
+.splash {
+  height: 100vh;
+  background: linear-gradient(145deg,#0FB9B1,#2ed1c9);
+  color: white;
+  text-align: center;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.splash-logo { width:120px; margin:auto; }
+
+/* Login */
+.login { text-align:center; padding-top:60px; }
+.login-logo { width:80px; margin-bottom:15px; }
+
+input {
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+  border-radius:14px;
+  border:1px solid #ddd;
+}
+
+button {
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:14px;
+  background:#0FB9B1;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+}
+
+.error { color:red; }
+
+/* Header */
+.top-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.header-logo { width:36px; }
+
+.bell b {
+  background:red;
+  color:white;
+  padding:2px 6px;
+  border-radius:50%;
+  font-size:12px;
+}
+
+/* Cards */
+.card {
+  background:white;
+  border-radius:18px;
+  padding:20px;
+  margin:15px 0;
+  box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+.balance-card { position:relative; }
+.eye-btn {
+  position:absolute;
+  top:15px;
+  right:15px;
+  background:none;
+  box-shadow:none;
+}
+
+/* Stats */
+.stats {
+  display:flex;
+  gap:10px;
+}
+.stat {
+  flex:1;
+  padding:14px;
+  border-radius:14px;
+  color:white;
+  text-align:center;
+}
+.income { background:#2ecc71; }
+.expense { background:#e74c3c; }
+.saving { background:#0FB9B1; }
+
+/* Actions */
+.actions {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+}
+.actions div {
+  background:white;
+  padding:14px;
+  border-radius:16px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+/* Promo */
+.promo {
+  background:linear-gradient(145deg,#0FB9B1,#38ada9);
+  color:white;
+}
+
+/* Transactions */
+.transactions { list-style:none; padding:0; }
+.transactions li {
+  display:flex;
+  justify-content:space-between;
+  padding:12px 0;
+  border-bottom:1px solid #eee;
+}
+.green { color:#2ecc71; }
+
+/* Bottom Nav */
+.bottom-nav {
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:white;
+  display:flex;
+  justify-content:space-around;
+  padding:12px;
+  box-shadow:0 -5px 15px rgba(0,0,0,.1);
+}
+.bottom-nav .active {
+  color:#0FB9B1;
+  font-weight:600;
+}
+
+/* Simple Header */
+.simple-header {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:20px;
+}
+.simple-header button {
+  width:auto;
+  padding:6px 12px;
+  background:#eee;
+  color:#333;
+}
+
+.center { text-align:center; }

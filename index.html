@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>United Union Bank V2</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SPLASH -->
+<div id="splash" class="screen splash active">
+  <img src="logo.jpeg" class="splash-logo">
+  <h1>United Union Bank</h1>
+  <p>Secure • Smart • United</p>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="screen login">
+  <img src="logo.jpeg" class="login-logo">
+  <h2>Welcome Back</h2>
+  <input id="userId" placeholder="User ID">
+  <input id="pin" type="password" placeholder="PIN">
+  <button onclick="login()">Login</button>
+  <p id="error" class="error"></p>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="screen">
+  <header class="top-header">
+    <img src="logo.jpeg" class="header-logo">
+    <span>Hi, Muhammad 👋</span>
+    <span class="bell">🔔<b>3</b></span>
+  </header>
+
+  <div class="card balance-card">
+    <p>Total Balance</p>
+    <h2 id="balance">PKR 245,600.00</h2>
+    <button class="eye-btn" onclick="toggleBalance()">👁️</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat income">Income<br><b>+45,000</b></div>
+    <div class="stat expense">Expenses<br><b>-32,000</b></div>
+    <div class="stat saving">Savings<br><b>18,000</b></div>
+  </div>
+
+  <h3>Quick Actions</h3>
+  <div class="actions">
+    <div onclick="navigate('send',this)">Send</div>
+    <div>Pay Bills</div>
+    <div>Top-Up</div>
+    <div>Transfer</div>
+  </div>
+
+  <div class="card promo">
+    🎉 Get 10% Cashback on Bill Payments
+  </div>
+
+  <h3>Recent Transactions</h3>
+  <ul class="transactions">
+    <li>Jazz Top-Up <span>-500</span></li>
+    <li>K-Electric <span>-4,200</span></li>
+    <li>Salary <span class="green">+45,000</span></li>
+  </ul>
+
+  <nav class="bottom-nav">
+    <span class="active" onclick="navigate('dashboard',this)">Home</span>
+    <span onclick="navigate('send',this)">Send</span>
+    <span onclick="navigate('qr',this)">QR</span>
+    <span onclick="navigate('more',this)">More</span>
+    <span onclick="navigate('profile',this)">Profile</span>
+  </nav>
+</div>
+
+<!-- SEND -->
+<div id="send" class="screen">
+  <header class="simple-header">
+    <button onclick="goHome()">←</button>
+    <h3>Send Money</h3>
+  </header>
+  <input placeholder="Recipient">
+  <input placeholder="Amount (PKR)">
+  <input placeholder="Bank Name">
+  <button>Send Money</button>
+</div>
+
+<!-- QR -->
+<div id="qr" class="screen">
+  <header class="simple-header">
+    <button onclick="goHome()">←</button>
+    <h3>QR Payment</h3>
+  </header>
+  <div class="card center">
+    <p>Scan QR to Pay</p>
+    <img src="https://dummyimage.com/200x200/cccccc/000&text=QR">
+  </div>
+</div>
+
+<!-- MORE -->
+<div id="more" class="screen">
+  <header class="simple-header">
+    <button onclick="goHome()">←</button>
+    <h3>More</h3>
+  </header>
+  <div class="card">Notifications</div>
+  <div class="card">Analytics</div>
+  <div class="card">Support Center</div>
+  <div class="card">Terms & Privacy</div>
+</div>
+
+<!-- PROFILE -->
+<div id="profile" class="screen">
+  <header class="simple-header">
+    <button onclick="goHome()">←</button>
+    <h3>Profile</h3>
+  </header>
+  <div class="card">
+    <p><b>Name:</b> Muhammad</p>
+    <p><b>User ID:</b> 393</p>
+    <p><b>Bank:</b> United Union Bank</p>
+  </div>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
